@@ -31,3 +31,7 @@ BEGIN
   COMMIT TRAN id_tran /* releases holdlock table lock */
 END
 GO
+GRANT EXECUTE ON  [dbo].[i40_return_ids] TO [PSRC\HShepard]
+GO
+GRANT EXECUTE ON  [dbo].[i40_return_ids] TO [PSRC\KThomas]
+GO

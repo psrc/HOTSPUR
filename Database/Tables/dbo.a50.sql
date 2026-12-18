@@ -25,3 +25,19 @@ CREATE NONCLUSTERED INDEX [G123multi_a] ON [dbo].[a50] ([TopoRuleID], [TopoRuleT
 GO
 CREATE SPATIAL INDEX [SA21_idx] ON [dbo].[a50] ([Shape]) USING geometry_auto_grid  WITH (BOUNDING_BOX = (-117104300, -99539600, 120385100, 101712900), CELLS_PER_OBJECT = 8) ON [PRIMARY]
 GO
+GRANT DELETE ON  [dbo].[a50] TO [PSRC\HShepard]
+GO
+GRANT INSERT ON  [dbo].[a50] TO [PSRC\HShepard]
+GO
+GRANT SELECT ON  [dbo].[a50] TO [PSRC\HShepard]
+GO
+GRANT UPDATE ON  [dbo].[a50] TO [PSRC\HShepard]
+GO
+GRANT DELETE ON  [dbo].[a50] TO [PSRC\KThomas]
+GO
+GRANT INSERT ON  [dbo].[a50] TO [PSRC\KThomas]
+GO
+GRANT SELECT ON  [dbo].[a50] TO [PSRC\KThomas]
+GO
+GRANT UPDATE ON  [dbo].[a50] TO [PSRC\KThomas]
+GO

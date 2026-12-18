@@ -23,7 +23,6 @@ CREATE TABLE [dbo].[a40]
 [Shape] [sys].[geometry] NULL,
 [GDB_GEOMATTR_DATA] [varbinary] (max) NULL,
 [SDE_STATE_ID] [bigint] NOT NULL,
-[projRteID_1] [int] NULL,
 [projDBS_1] [nvarchar] (25) COLLATE SQL_Latin1_General_CP1_CI_AS NULL,
 [projID_1] [nvarchar] (25) COLLATE SQL_Latin1_General_CP1_CI_AS NULL,
 [version_1] [int] NULL,
@@ -89,4 +88,20 @@ GO
 CREATE NONCLUSTERED INDEX [a40_state_ix2] ON [dbo].[a40] ([SDE_STATE_ID]) WITH (FILLFACTOR=100) ON [PRIMARY]
 GO
 CREATE SPATIAL INDEX [SA11_idx] ON [dbo].[a40] ([Shape]) USING geometry_auto_grid  WITH (BOUNDING_BOX = (1143235.6470588236, -83079.705882353, 1555109, 483110), CELLS_PER_OBJECT = 8) ON [PRIMARY]
+GO
+GRANT DELETE ON  [dbo].[a40] TO [PSRC\HShepard]
+GO
+GRANT INSERT ON  [dbo].[a40] TO [PSRC\HShepard]
+GO
+GRANT SELECT ON  [dbo].[a40] TO [PSRC\HShepard]
+GO
+GRANT UPDATE ON  [dbo].[a40] TO [PSRC\HShepard]
+GO
+GRANT DELETE ON  [dbo].[a40] TO [PSRC\KThomas]
+GO
+GRANT INSERT ON  [dbo].[a40] TO [PSRC\KThomas]
+GO
+GRANT SELECT ON  [dbo].[a40] TO [PSRC\KThomas]
+GO
+GRANT UPDATE ON  [dbo].[a40] TO [PSRC\KThomas]
 GO

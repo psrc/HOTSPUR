@@ -102,3 +102,7 @@ BEGIN
     RAISERROR (N'INTEGER OVERFLOW', 16, -1)
 END 
 GO
+GRANT EXECUTE ON  [dbo].[i44_get_ids] TO [PSRC\HShepard]
+GO
+GRANT EXECUTE ON  [dbo].[i44_get_ids] TO [PSRC\KThomas]
+GO

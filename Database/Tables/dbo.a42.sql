@@ -41,7 +41,9 @@ CREATE TABLE [dbo].[a42]
 [frequent] [smallint] NULL,
 [Shape] [sys].[geometry] NULL,
 [GDB_GEOMATTR_DATA] [varbinary] (max) NULL,
-[SDE_STATE_ID] [bigint] NOT NULL
+[SDE_STATE_ID] [bigint] NOT NULL,
+[transit_scenario] [int] NULL,
+[Field] [int] NULL
 ) ON [PRIMARY]
 GO
 ALTER TABLE [dbo].[a42] ADD CONSTRAINT [A_g13_ck] CHECK (([SHAPE].[STSrid]=(2285)))
@@ -53,4 +55,20 @@ GO
 CREATE NONCLUSTERED INDEX [a42_state_ix2] ON [dbo].[a42] ([SDE_STATE_ID]) WITH (FILLFACTOR=100) ON [PRIMARY]
 GO
 CREATE SPATIAL INDEX [SA13_idx] ON [dbo].[a42] ([Shape]) USING geometry_auto_grid  WITH (BOUNDING_BOX = (1174245.1764705882, 22822.4705882353, 1459714.7058823528, 467867.9411764706), CELLS_PER_OBJECT = 16) ON [PRIMARY]
+GO
+GRANT DELETE ON  [dbo].[a42] TO [PSRC\HShepard]
+GO
+GRANT INSERT ON  [dbo].[a42] TO [PSRC\HShepard]
+GO
+GRANT SELECT ON  [dbo].[a42] TO [PSRC\HShepard]
+GO
+GRANT UPDATE ON  [dbo].[a42] TO [PSRC\HShepard]
+GO
+GRANT DELETE ON  [dbo].[a42] TO [PSRC\KThomas]
+GO
+GRANT INSERT ON  [dbo].[a42] TO [PSRC\KThomas]
+GO
+GRANT SELECT ON  [dbo].[a42] TO [PSRC\KThomas]
+GO
+GRANT UPDATE ON  [dbo].[a42] TO [PSRC\KThomas]
 GO

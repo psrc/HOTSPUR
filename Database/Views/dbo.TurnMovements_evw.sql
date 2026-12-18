@@ -578,3 +578,19 @@ IF (SELECT COUNT (*) FROM dbo.SDE_mvtables_modified WHERE state_id = @current_st
   EXECUTE dbo.SDE_mvmodified_table_insert 37, @current_state
 END
 GO
+GRANT DELETE ON  [dbo].[TurnMovements_evw] TO [PSRC\HShepard]
+GO
+GRANT INSERT ON  [dbo].[TurnMovements_evw] TO [PSRC\HShepard]
+GO
+GRANT SELECT ON  [dbo].[TurnMovements_evw] TO [PSRC\HShepard]
+GO
+GRANT UPDATE ON  [dbo].[TurnMovements_evw] TO [PSRC\HShepard]
+GO
+GRANT DELETE ON  [dbo].[TurnMovements_evw] TO [PSRC\KThomas]
+GO
+GRANT INSERT ON  [dbo].[TurnMovements_evw] TO [PSRC\KThomas]
+GO
+GRANT SELECT ON  [dbo].[TurnMovements_evw] TO [PSRC\KThomas]
+GO
+GRANT UPDATE ON  [dbo].[TurnMovements_evw] TO [PSRC\KThomas]
+GO
